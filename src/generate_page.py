@@ -15,6 +15,8 @@ def generate_page(from_path, template_path, dest_path, basepath):
 
     from_html = markdown_to_html_node(from_md).to_html()
 
+    print(f"Generating page for: {from_path}")
+
 
     title = extract_title(from_md)
 

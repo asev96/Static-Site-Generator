@@ -7,5 +7,4 @@ def extract_title(markdown):
         if line.startswith("# "):
             cleaned = line.strip("# ")
             return cleaned
-
-    raise Exception("no h1 heading")
+    return "Untitled"
